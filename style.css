@@ -155,3 +155,4 @@ html[data-theme="dark"] .hero .logo-big { filter: drop-shadow(0 14px 26px rgba(0
 .theme:hover { border-color: var(--acc); color: var(--acc); }
 .theme svg { width: 16px; height: 16px; }
 @media (max-width: 760px) { .theme { padding: 5px 9px; } .theme span { display: none; } }
+.game .icon.icon-framed { border-radius: 0; background: transparent; box-shadow: none; overflow: visible; object-fit: contain; }
