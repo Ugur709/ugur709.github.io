@@ -1,0 +1,2 @@
+# DUOZEROSTUDIO - app-ads.txt
+# AdMob yayıncı satırı, AdMob hesabındaki "app-ads.txt" bölümünden alınıp buraya eklenecek.
