@@ -127,3 +127,31 @@ html[lang="en"] [data-lang="tr"], html[lang="tr"] [data-lang="en"] { display: no
   .btn.ghost { margin: 10px 0 0; }
   section { padding: 52px 0; }
 }
+
+/* Gece (koyu) tema: varsayılan. Gündüz düğmesi html[data-theme="light"] yapar. */
+html[data-theme="dark"] {
+  --bg: #0F0C0E;
+  --bg2: #17121A;
+  --card: #1C1619;
+  --line: rgba(255, 255, 255, 0.09);
+  --ink: #F3EEF0;
+  --mut: #ADA2A7;
+  --acc: #D9435C;
+  --acc-dark: #A3283E;
+  --acc-soft: rgba(217, 67, 92, 0.16);
+  --link: #F06A82;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  color-scheme: dark;
+}
+html[data-theme="dark"] header.top { background: rgba(15, 12, 14, 0.9); }
+html[data-theme="dark"] .hero { background: radial-gradient(800px 420px at 85% 30%, rgba(217, 67, 92, 0.18), transparent 70%), linear-gradient(180deg, #120E11, var(--bg2)); }
+html[data-theme="dark"] .lang, html[data-theme="dark"] .btn.ghost, html[data-theme="dark"] .btn.ghost:hover, html[data-theme="dark"] .theme { background: var(--card); color: var(--ink); }
+html[data-theme="dark"] .value { background: var(--card); }
+html[data-theme="dark"] .contact .btn { background: #FFFFFF; color: var(--acc-dark); }
+html[data-theme="dark"] .hero .logo-big { filter: drop-shadow(0 14px 26px rgba(0, 0, 0, 0.6)); }
+
+/* Gece/gündüz düğmesi */
+.theme { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: #FFFFFF; color: var(--ink); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.theme:hover { border-color: var(--acc); color: var(--acc); }
+.theme svg { width: 16px; height: 16px; }
+@media (max-width: 760px) { .theme { padding: 5px 9px; } .theme span { display: none; } }
