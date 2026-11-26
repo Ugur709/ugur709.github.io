@@ -110,3 +110,14 @@ html[lang="en"] [data-lang="tr"], html[lang="tr"] [data-lang="en"] { display: no
   .btn.ghost { margin: 10px 0 0; }
   section { padding: 48px 0; }
 }
+
+/* Oyun kartı bağlantıları ve Google Play rozeti */
+.game a.cover { display: block; }
+.game a.cover img.bg { transition: transform .35s ease; }
+.game a.cover:hover img.bg { transform: scale(1.04); }
+.game a.head { color: var(--ink); }
+.game a.head:hover { text-decoration: none; }
+.game a.head:hover h3 { color: var(--acc); }
+.game .foot { align-items: center; }
+.game a.play { display: inline-flex; }
+.game a.play img { height: 58px; width: auto; margin: -9px; }
